@@ -57,10 +57,10 @@ import '../styles/global.css';
           </a>
         </div>
         <div class="flex items-center gap-4">
-          <a href="https://carto-taco.vercel.app/census" target="_blank" rel="noopener noreferrer" class="hidden md:inline-flex text-xs font-bold font-body uppercase tracking-widest text-text-secondary hover:text-accent">
+          <a href="https://carto-taco.vercel.app/census" target="_blank" rel="noopener" class="hidden md:inline-flex text-xs font-bold font-body uppercase tracking-widest text-text-secondary hover:text-accent">
             Taco Census
           </a>
-          <a href="https://carto-taco.vercel.app" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex text-xs font-bold font-body uppercase tracking-widest text-accent hover:text-accent-hover border border-accent px-4 py-2 hover:bg-accent hover:text-white">
+          <a href="https://carto-taco.vercel.app" target="_blank" rel="noopener" class="hidden sm:inline-flex text-xs font-bold font-body uppercase tracking-widest text-accent hover:text-accent-hover border border-accent px-4 py-2 hover:bg-accent hover:text-white">
             Open the App
           </a>
           <div class="flex items-center gap-2">
@@ -112,7 +112,7 @@ import '../styles/global.css';
             No algorithms. No sponsored results.{' '}<br class="hidden sm:block" />
             Just the spots worth knowing.
           </p>
-          <a id="open-now" href="https://carto-taco.vercel.app/census" target="_blank" rel="noopener noreferrer" class="mt-10 inline-flex items-center gap-3 group">
+          <a id="open-now" href="https://carto-taco.vercel.app/census" target="_blank" rel="noopener" class="mt-10 inline-flex items-center gap-3 group">
             <span class="live-dot shrink-0" aria-hidden="true"></span>
             <span data-live-text class="text-xs font-body uppercase tracking-widest text-text-secondary group-hover:text-accent transition-colors">Live from the Taco Census &rarr;</span>
           </a>
@@ -120,7 +120,7 @@ import '../styles/global.css';
             <a
               href="https://carto-taco.vercel.app"
               target="_blank"
-              rel="noopener noreferrer"
+              rel="noopener"
               class="group inline-flex items-center justify-center gap-3 px-8 py-4 bg-accent text-white font-display font-bold uppercase tracking-wider text-sm hover:bg-accent-hover border-2 border-accent hover:border-accent-hover"
             >
               Open CartoTaco
@@ -129,7 +129,7 @@ import '../styles/global.css';
             <a
               href="https://carto-taco.vercel.app/census"
               target="_blank"
-              rel="noopener noreferrer"
+              rel="noopener"
               class="group inline-flex items-center justify-center gap-3 px-8 py-4 text-accent font-display font-bold uppercase tracking-wider text-sm border-2 border-accent hover:bg-accent hover:text-white"
             >
               Explore the Taco Census
@@ -333,7 +333,7 @@ import '../styles/global.css';
           <p class="text-sm text-text-secondary leading-relaxed mb-4">
             Spots are split two ways. <strong class="text-text-primary">Seen here</strong> means I photographed it there on a visit. <strong class="text-text-primary">Listed on the menu survey</strong> means the survey recorded it, but I haven’t confirmed it on a visit yet.
           </p>
-          <a href="https://carto-taco.vercel.app/salsa" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-xs font-bold font-body uppercase tracking-widest text-accent hover:text-accent-hover">
+          <a href="https://carto-taco.vercel.app/salsa" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-xs font-bold font-body uppercase tracking-widest text-accent hover:text-accent-hover">
             Open the Salsa Atlas <i class="ph-bold ph-arrow-right"></i>
           </a>
         </div>
@@ -437,7 +437,7 @@ import '../styles/global.css';
             <i class="ph ph-chart-bar text-accent text-3xl mb-3 block"></i>
             <h3 class="font-display text-base font-extrabold text-text-primary uppercase tracking-wide mb-2">The Tucson Taco Census</h3>
             <p class="text-sm text-text-secondary leading-relaxed mb-3">A live, shareable dashboard of the whole city’s taco scene: open right now, the protein leaderboard, tortilla politics, and when the city’s taco doors are open.</p>
-            <a href="https://carto-taco.vercel.app/census" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-xs font-bold font-body uppercase tracking-widest text-accent hover:text-accent-hover">
+            <a href="https://carto-taco.vercel.app/census" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-xs font-bold font-body uppercase tracking-widest text-accent hover:text-accent-hover">
               Explore the census <i class="ph-bold ph-arrow-right"></i>
             </a>
           </div>
@@ -611,7 +611,7 @@ import '../styles/global.css';
         <a
           href="https://carto-taco.vercel.app"
           target="_blank"
-          rel="noopener noreferrer"
+          rel="noopener"
           class="group inline-flex items-center gap-3 px-8 py-4 bg-accent text-white font-display font-bold uppercase tracking-wider text-sm hover:bg-accent-hover border-2 border-accent hover:border-accent-hover"
         >
           Create a Free Account
@@ -632,7 +632,7 @@ import '../styles/global.css';
           <a
             href="https://carto-taco.vercel.app"
             target="_blank"
-            rel="noopener noreferrer"
+            rel="noopener"
             class="group inline-flex items-center gap-3 px-10 py-5 bg-accent text-white font-display font-bold uppercase tracking-wider text-base hover:bg-accent-hover border-2 border-accent hover:border-accent-hover"
           >
             Open CartoTaco
@@ -678,7 +678,7 @@ import '../styles/global.css';
       <a
         href="https://carto-taco.vercel.app"
         target="_blank"
-        rel="noopener noreferrer"
+        rel="noopener"
         class="flex items-center justify-center w-full px-6 py-3.5 bg-accent text-white font-display font-bold uppercase tracking-wider text-sm hover:bg-accent-hover"
       >
         Open CartoTaco
@@ -699,6 +699,28 @@ import '../styles/global.css';
           gsap.from(openNow.querySelector('[data-count]'), { textContent: 0, duration: 1.4, ease: 'power2.out', snap: { textContent: 1 } });
         }
       }).catch(() => {});
+    </script>
+
+    <!-- PostHog: same project as the app, told apart by surface = site. Silent without the key. -->
+    <script>
+      import posthog from 'posthog-js';
+
+      const KEY = import.meta.env.PUBLIC_POSTHOG_KEY;
+      if (KEY) {
+        posthog.init(KEY, {
+          api_host: 'https://us.i.posthog.com',
+          person_profiles: 'identified_only',
+          capture_pageleave: true,
+          capture_exceptions: true,
+          disable_session_recording: true
+        });
+        const live = /^(www\.)?cartotaco\.com$/.test(location.hostname);
+        posthog.register({ surface: 'site', env: live ? 'production' : import.meta.env.DEV ? 'development' : 'preview' });
+        document.addEventListener('click', (e) => {
+          const link = e.target.closest('a[href^="https://carto-taco.vercel.app"]');
+          if (link) posthog.capture('app_link_clicked', { to: new URL(link.href).pathname });
+        });
+      }
     </script>
 
     <!-- Dark mode toggle script -->

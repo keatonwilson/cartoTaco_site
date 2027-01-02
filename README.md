@@ -50,3 +50,7 @@ npm run preview  # preview the build locally
 - Grain texture overlay throughout
 - Live "spots open right now" line, read from the public `sites_complete` view
 - Single `.astro` page, no JS framework
+
+## Analytics
+
+Set `PUBLIC_POSTHOG_KEY` in the Cloudflare Pages build variables (the app's PostHog project key). Without it nothing is sent. Events are listed in the app repo, `docs/MONITORING.md`.
